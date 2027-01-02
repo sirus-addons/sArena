@@ -1,0 +1,14 @@
+## Interface: 50400
+## X-SIRUS-VERSION: 8
+## Title: sArena |cffff8000Sirus Reborn|r |TInterface\\AddOns\\sArena_SirusReborn\\Media\\logo:16:16|t
+## Notes: Enhanced Arena Frames for Sirus Reborn
+## Version: 3.2.3-sirus
+## Author: Stako, "reloaded" by Bodify, Sirus Reborn by Qblolz
+## IconTexture: Interface\\AddOns\\sArena_SirusReborn\\Media\\logo
+## OptionalDeps: sArena
+## X-Category: PvP/Arena
+## X-Credits: Tekkub, Starship, Kouri, Kollektiv, Lyn, haste, evl, Zork, jturel, wardz, A3st (delayy), sammers21, Aeded, Xaryu, Mageiden, Probably more...
+## SavedVariables: sArena_ReloadedDB
+## X-Sirus-Update: https://github.com/Qblolz/sArena_SirusReborn/tree/sirus_reborn/sArena_SirusReborn
+
+sArena_MoP.xml
